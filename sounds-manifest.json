@@ -1,0 +1,520 @@
+{
+  "base_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main",
+  "format": "mp3-48kbps-16khz-mono-alexa-ssml",
+  "count": 57,
+  "clips": [
+    {
+      "category_id": "01-dinner",
+      "category": "Dinner / Time to Eat",
+      "filename": "good-soup.mp3",
+      "original": "good-soup.mp3",
+      "relpath": "01-dinner/good-soup.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/good-soup.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/good-soup.mp3\"/>"
+    },
+    {
+      "category_id": "01-dinner",
+      "category": "Dinner / Time to Eat",
+      "filename": "dinner-is-served.mp3",
+      "original": "helluva-boss-dinner-is-served.mp3",
+      "relpath": "01-dinner/dinner-is-served.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/dinner-is-served.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/dinner-is-served.mp3\"/>"
+    },
+    {
+      "category_id": "01-dinner",
+      "category": "Dinner / Time to Eat",
+      "filename": "meats-back-on-the-menu.mp3",
+      "original": "looks-like-meats-back-on-the-menu-boys.mp3",
+      "relpath": "01-dinner/meats-back-on-the-menu.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/meats-back-on-the-menu.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/meats-back-on-the-menu.mp3\"/>"
+    },
+    {
+      "category_id": "01-dinner",
+      "category": "Dinner / Time to Eat",
+      "filename": "offer-he-cant-refuse.mp3",
+      "original": "make-offer-he-cant-refuse.mp3",
+      "relpath": "01-dinner/offer-he-cant-refuse.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/offer-he-cant-refuse.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/offer-he-cant-refuse.mp3\"/>"
+    },
+    {
+      "category_id": "01-dinner",
+      "category": "Dinner / Time to Eat",
+      "filename": "second-breakfast.mp3",
+      "original": "what-about-second-breakfast_3Rdl7ny.mp3",
+      "relpath": "01-dinner/second-breakfast.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/second-breakfast.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/01-dinner/second-breakfast.mp3\"/>"
+    },
+    {
+      "category_id": "02-leaving",
+      "category": "Leaving the House / Hurry Up",
+      "filename": "all-aboard.mp3",
+      "original": "polar-express-all-aboard.mp3",
+      "relpath": "02-leaving/all-aboard.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/all-aboard.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/all-aboard.mp3\"/>"
+    },
+    {
+      "category_id": "02-leaving",
+      "category": "Leaving the House / Hurry Up",
+      "filename": "chewie-roar.mp3",
+      "original": "roar-chewie.mp3",
+      "relpath": "02-leaving/chewie-roar.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/chewie-roar.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/chewie-roar.mp3\"/>"
+    },
+    {
+      "category_id": "02-leaving",
+      "category": "Leaving the House / Hurry Up",
+      "filename": "we-dont-need-roads.mp3",
+      "original": "we-dont-need-roads.mp3",
+      "relpath": "02-leaving/we-dont-need-roads.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/we-dont-need-roads.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/we-dont-need-roads.mp3\"/>"
+    },
+    {
+      "category_id": "02-leaving",
+      "category": "Leaving the House / Hurry Up",
+      "filename": "wheres-my-supersuit.mp3",
+      "original": "wheres-my-supersuit.mp3",
+      "relpath": "02-leaving/wheres-my-supersuit.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/wheres-my-supersuit.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/02-leaving/wheres-my-supersuit.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "avengers-assemble.mp3",
+      "original": "avengers-assemble.mp3",
+      "relpath": "03-assemble/avengers-assemble.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/avengers-assemble.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/avengers-assemble.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "band-back-together.mp3",
+      "original": "band-back-together.mp3",
+      "relpath": "03-assemble/band-back-together.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/band-back-together.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/band-back-together.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "inconceivable.mp3",
+      "original": "inconceivable.mp3",
+      "relpath": "03-assemble/inconceivable.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/inconceivable.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/inconceivable.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "obi-wan-hello-there.mp3",
+      "original": "obi-wan-hello-there.mp3",
+      "relpath": "03-assemble/obi-wan-hello-there.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/obi-wan-hello-there.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/obi-wan-hello-there.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "to-infinity-and-beyond.mp3",
+      "original": "to-infinity-and-beyond.mp3",
+      "relpath": "03-assemble/to-infinity-and-beyond.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/to-infinity-and-beyond.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/to-infinity-and-beyond.mp3\"/>"
+    },
+    {
+      "category_id": "03-assemble",
+      "category": "Come Downstairs / Family Assemble",
+      "filename": "star-trek-red-alert.mp3",
+      "original": "tos-red-akert-powerslave.mp3",
+      "relpath": "03-assemble/star-trek-red-alert.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/star-trek-red-alert.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/03-assemble/star-trek-red-alert.mp3\"/>"
+    },
+    {
+      "category_id": "04-quiet",
+      "category": "Be Quiet / Tone It Down",
+      "filename": "surrounded-by-idiots.mp3",
+      "original": "im-surrounded-by-idiots.mp3",
+      "relpath": "04-quiet/surrounded-by-idiots.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/surrounded-by-idiots.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/surrounded-by-idiots.mp3\"/>"
+    },
+    {
+      "category_id": "04-quiet",
+      "category": "Be Quiet / Tone It Down",
+      "filename": "thats-enough-stop-it.mp3",
+      "original": "jim-ross-thats-enough-stop-it.mp3",
+      "relpath": "04-quiet/thats-enough-stop-it.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/thats-enough-stop-it.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/thats-enough-stop-it.mp3\"/>"
+    },
+    {
+      "category_id": "04-quiet",
+      "category": "Be Quiet / Tone It Down",
+      "filename": "serenity-now.mp3",
+      "original": "serenitynow.mp3",
+      "relpath": "04-quiet/serenity-now.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/serenity-now.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/serenity-now.mp3\"/>"
+    },
+    {
+      "category_id": "04-quiet",
+      "category": "Be Quiet / Tone It Down",
+      "filename": "everybody-stay-calm.mp3",
+      "original": "the_office_stay_calm.mp3",
+      "relpath": "04-quiet/everybody-stay-calm.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/everybody-stay-calm.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/everybody-stay-calm.mp3\"/>"
+    },
+    {
+      "category_id": "04-quiet",
+      "category": "Be Quiet / Tone It Down",
+      "filename": "zip-it.mp3",
+      "original": "zip-it-long-version.mp3",
+      "relpath": "04-quiet/zip-it.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/zip-it.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/04-quiet/zip-it.mp3\"/>"
+    },
+    {
+      "category_id": "05-chores",
+      "category": "Homework / Chores",
+      "filename": "you-shall-not-pass.mp3",
+      "original": "gandalf_shallnotpass.mp3",
+      "relpath": "05-chores/you-shall-not-pass.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/you-shall-not-pass.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/you-shall-not-pass.mp3\"/>"
+    },
+    {
+      "category_id": "05-chores",
+      "category": "Homework / Chores",
+      "filename": "get-back-to-work.mp3",
+      "original": "get-back-to-work.mp3",
+      "relpath": "05-chores/get-back-to-work.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/get-back-to-work.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/get-back-to-work.mp3\"/>"
+    },
+    {
+      "category_id": "05-chores",
+      "category": "Homework / Chores",
+      "filename": "just-keep-swimming.mp3",
+      "original": "keepswimming.mp3",
+      "relpath": "05-chores/just-keep-swimming.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/just-keep-swimming.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/just-keep-swimming.mp3\"/>"
+    },
+    {
+      "category_id": "05-chores",
+      "category": "Homework / Chores",
+      "filename": "mission-impossible.mp3",
+      "original": "m3.mp3",
+      "relpath": "05-chores/mission-impossible.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/mission-impossible.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/05-chores/mission-impossible.mp3\"/>"
+    },
+    {
+      "category_id": "06-bedtime",
+      "category": "Bedtime / Go to Sleep",
+      "filename": "may-the-force-be-with-you.mp3",
+      "original": "force.mp3",
+      "relpath": "06-bedtime/may-the-force-be-with-you.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/may-the-force-be-with-you.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/may-the-force-be-with-you.mp3\"/>"
+    },
+    {
+      "category_id": "06-bedtime",
+      "category": "Bedtime / Go to Sleep",
+      "filename": "go-to-sleep.mp3",
+      "original": "go-to-sleep-real-version.mp3",
+      "relpath": "06-bedtime/go-to-sleep.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/go-to-sleep.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/go-to-sleep.mp3\"/>"
+    },
+    {
+      "category_id": "06-bedtime",
+      "category": "Bedtime / Go to Sleep",
+      "filename": "goodnight-old-friend.mp3",
+      "original": "good-night-old-friend.mp3",
+      "relpath": "06-bedtime/goodnight-old-friend.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/goodnight-old-friend.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/goodnight-old-friend.mp3\"/>"
+    },
+    {
+      "category_id": "06-bedtime",
+      "category": "Bedtime / Go to Sleep",
+      "filename": "keep-the-change-filthy-animal.mp3",
+      "original": "keep-the-change-ya-filthy-animal.mp3",
+      "relpath": "06-bedtime/keep-the-change-filthy-animal.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/keep-the-change-filthy-animal.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/keep-the-change-filthy-animal.mp3\"/>"
+    },
+    {
+      "category_id": "06-bedtime",
+      "category": "Bedtime / Go to Sleep",
+      "filename": "taps.mp3",
+      "original": "taps.mp3",
+      "relpath": "06-bedtime/taps.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/taps.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/06-bedtime/taps.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "alarm-clock.mp3",
+      "original": "alarm_clock.mp3",
+      "relpath": "07-wakeup/alarm-clock.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/alarm-clock.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/alarm-clock.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "reveille-bugle.mp3",
+      "original": "army-bugle-reveille.mp3",
+      "relpath": "07-wakeup/reveille-bugle.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/reveille-bugle.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/reveille-bugle.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "everything-is-awesome.mp3",
+      "original": "everything-is-awesome.mp3",
+      "relpath": "07-wakeup/everything-is-awesome.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/everything-is-awesome.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/everything-is-awesome.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "good-morning-vietnam.mp3",
+      "original": "goodmorn1.mp3",
+      "relpath": "07-wakeup/good-morning-vietnam.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/good-morning-vietnam.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/good-morning-vietnam.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "heres-johnny.mp3",
+      "original": "heres-johnny_1.mp3",
+      "relpath": "07-wakeup/heres-johnny.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/heres-johnny.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/heres-johnny.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "i-like-to-move-it.mp3",
+      "original": "i-like-to-move-it-short.mp3",
+      "relpath": "07-wakeup/i-like-to-move-it.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/i-like-to-move-it.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/i-like-to-move-it.mp3\"/>"
+    },
+    {
+      "category_id": "07-wakeup",
+      "category": "Wake Up / Morning Call",
+      "filename": "i-got-you-babe.mp3",
+      "original": "sonny_cher_-_i_got_you_babe_qoret.mp3",
+      "relpath": "07-wakeup/i-got-you-babe.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/i-got-you-babe.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/07-wakeup/i-got-you-babe.mp3\"/>"
+    },
+    {
+      "category_id": "08-laundry",
+      "category": "Laundry / Groceries / Pitch In",
+      "filename": "bigger-boat-mp3.mp3",
+      "original": "biggerboat.mp3",
+      "relpath": "08-laundry/bigger-boat-mp3.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/bigger-boat-mp3.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/bigger-boat-mp3.mp3\"/>"
+    },
+    {
+      "category_id": "08-laundry",
+      "category": "Laundry / Groceries / Pitch In",
+      "filename": "i-need-a-hero.mp3",
+      "original": "i-need-a-hero-shrek-2.mp3",
+      "relpath": "08-laundry/i-need-a-hero.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/i-need-a-hero.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/i-need-a-hero.mp3\"/>"
+    },
+    {
+      "category_id": "08-laundry",
+      "category": "Laundry / Groceries / Pitch In",
+      "filename": "bigger-boat-jaws.mp3",
+      "original": "jaws_boat.wav",
+      "relpath": "08-laundry/bigger-boat-jaws.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/bigger-boat-jaws.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/bigger-boat-jaws.mp3\"/>"
+    },
+    {
+      "category_id": "08-laundry",
+      "category": "Laundry / Groceries / Pitch In",
+      "filename": "houston-we-have-a-problem.mp3",
+      "original": "movie-quote-houston-we-have-a-problem.mp3",
+      "relpath": "08-laundry/houston-we-have-a-problem.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/houston-we-have-a-problem.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/houston-we-have-a-problem.mp3\"/>"
+    },
+    {
+      "category_id": "08-laundry",
+      "category": "Laundry / Groceries / Pitch In",
+      "filename": "reinforcements.mp3",
+      "original": "reinforcements.mp3",
+      "relpath": "08-laundry/reinforcements.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/reinforcements.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/08-laundry/reinforcements.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "20th-century-fox-fanfare.mp3",
+      "original": "20th-century-fox-fanfare.mp3",
+      "relpath": "09-movie-night/20th-century-fox-fanfare.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/20th-century-fox-fanfare.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/20th-century-fox-fanfare.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "its-showtime.mp3",
+      "original": "its-show-time-beetlejuice.mp3",
+      "relpath": "09-movie-night/its-showtime.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/its-showtime.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/its-showtime.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "jumanji-drums.mp3",
+      "original": "jumanji.mp3",
+      "relpath": "09-movie-night/jumanji-drums.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/jumanji-drums.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/jumanji-drums.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "lets-get-ready-to-rumble.mp3",
+      "original": "lets-get-ready-to-rumble.mp3",
+      "relpath": "09-movie-night/lets-get-ready-to-rumble.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/lets-get-ready-to-rumble.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/lets-get-ready-to-rumble.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "mario-here-we-go.mp3",
+      "original": "mario-64-here-we-go-voice.mp3",
+      "relpath": "09-movie-night/mario-here-we-go.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/mario-here-we-go.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/mario-here-we-go.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "squirrel.mp3",
+      "original": "squirrel-from-up.mp3",
+      "relpath": "09-movie-night/squirrel.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/squirrel.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/squirrel.mp3\"/>"
+    },
+    {
+      "category_id": "09-movie-night",
+      "category": "Movie Night / Attention Grabbers",
+      "filename": "thx-deep-note.mp3",
+      "original": "thx.mp3",
+      "relpath": "09-movie-night/thx-deep-note.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/thx-deep-note.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/09-movie-night/thx-deep-note.mp3\"/>"
+    },
+    {
+      "category_id": "10-warnings",
+      "category": "Dad & Mom Warning Shots",
+      "filename": "youre-killin-me-smalls.mp3",
+      "original": "3-youre-killin-me-smalls.mp3",
+      "relpath": "10-warnings/youre-killin-me-smalls.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/youre-killin-me-smalls.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/youre-killin-me-smalls.mp3\"/>"
+    },
+    {
+      "category_id": "10-warnings",
+      "category": "Dad & Mom Warning Shots",
+      "filename": "dont-make-me-angry.mp3",
+      "original": "hulk.mp3",
+      "relpath": "10-warnings/dont-make-me-angry.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/dont-make-me-angry.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/dont-make-me-angry.mp3\"/>"
+    },
+    {
+      "category_id": "10-warnings",
+      "category": "Dad & Mom Warning Shots",
+      "filename": "count-of-ten.mp3",
+      "original": "ill-give-you-to-the-count-of-times-up.mp3",
+      "relpath": "10-warnings/count-of-ten.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/count-of-ten.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/count-of-ten.mp3\"/>"
+    },
+    {
+      "category_id": "10-warnings",
+      "category": "Dad & Mom Warning Shots",
+      "filename": "imperial-march.mp3",
+      "original": "imperial_march.mp3",
+      "relpath": "10-warnings/imperial-march.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/imperial-march.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/imperial-march.mp3\"/>"
+    },
+    {
+      "category_id": "10-warnings",
+      "category": "Dad & Mom Warning Shots",
+      "filename": "jaws-theme.mp3",
+      "original": "jaws-theme_TDORPKA.mp3",
+      "relpath": "10-warnings/jaws-theme.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/jaws-theme.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/10-warnings/jaws-theme.mp3\"/>"
+    },
+    {
+      "category_id": "11-extra",
+      "category": "Extra Movie Clips",
+      "filename": "bring-out-your-dead.mp3",
+      "original": "bring_out_your_dead.wav",
+      "relpath": "11-extra/bring-out-your-dead.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/bring-out-your-dead.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/bring-out-your-dead.mp3\"/>"
+    },
+    {
+      "category_id": "11-extra",
+      "category": "Extra Movie Clips",
+      "filename": "chewie-classic.mp3",
+      "original": "chewy.wav",
+      "relpath": "11-extra/chewie-classic.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/chewie-classic.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/chewie-classic.mp3\"/>"
+    },
+    {
+      "category_id": "11-extra",
+      "category": "Extra Movie Clips",
+      "filename": "quiet-monty-python.mp3",
+      "original": "quiet.wav",
+      "relpath": "11-extra/quiet-monty-python.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/quiet-monty-python.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/quiet-monty-python.mp3\"/>"
+    },
+    {
+      "category_id": "11-extra",
+      "category": "Extra Movie Clips",
+      "filename": "the-force-star-wars.mp3",
+      "original": "the_force.wav",
+      "relpath": "11-extra/the-force-star-wars.mp3",
+      "raw_url": "https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/the-force-star-wars.mp3",
+      "ssml": "<audio src=\"https://raw.githubusercontent.com/jerrysabor/sounds/main/11-extra/the-force-star-wars.mp3\"/>"
+    }
+  ]
+}
